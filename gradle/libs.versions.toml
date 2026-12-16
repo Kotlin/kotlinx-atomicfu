@@ -11,6 +11,7 @@ node-gradle = "3.1.1"
 gradle-plugin-publish = "2.1.1"
 gradle-develocity = "3.17.6"
 lincheck = "3.1.1"
+kotlinx-benchmark = "0.6.0-rc2"
 
 [libraries]
 
@@ -43,6 +44,7 @@ slf4j-simple = { group = "org.slf4j", name = "slf4j-simple", version.ref = "slf4
 # Testing depedencies
 junit-junit = { group = "junit", name = "junit", version.ref = "junit" }
 jetbrains-lincheck = { group = "org.jetbrains.lincheck", name = "lincheck", version.ref = "lincheck" }
+kotlinx-benchmark-runtime = { group = "org.jetbrains.kotlinx", name = "kotlinx-benchmark-runtime", version.ref = "kotlinx-benchmark" }
 
 # Maven dependencies
 maven-core = { group = "org.apache.maven", name = "maven-core", version.ref = "maven" }
@@ -58,4 +60,5 @@ gradle-nodePlugin = { id = "com.github.node-gradle.node", version.ref = "node-gr
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 kotlinx-binaryCompatibilityValidator = { id = "org.jetbrains.kotlinx.binary-compatibility-validator", version.ref = "kotlinx-binaryCompatibilityValidator"}
 gradle-pluginPublish =  { id = "com.gradle.plugin-publish", version.ref = "gradle-plugin-publish" }
+kotlinx-benchmark = { id = "org.jetbrains.kotlinx.benchmark", version.ref = "kotlinx-benchmark" }
 
