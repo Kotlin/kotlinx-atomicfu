@@ -22,3 +22,4 @@ include("atomicfu-gradle-plugin")
 include("atomicfu-maven-plugin")
 
 include("integration-testing")
+include("atomicfu-runtime-benchmarks")
