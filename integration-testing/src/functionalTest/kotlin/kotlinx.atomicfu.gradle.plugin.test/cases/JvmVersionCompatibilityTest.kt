@@ -3,6 +3,7 @@ package kotlinx.atomicfu.gradle.plugin.test.cases
 import kotlinx.atomicfu.gradle.plugin.test.framework.runner.GradleBuild
 import kotlinx.atomicfu.gradle.plugin.test.framework.runner.cleanAndBuild
 import kotlinx.atomicfu.gradle.plugin.test.framework.runner.createGradleBuildFromSources
+import kotlin.test.Ignore
 import kotlin.test.Test
 
 class JvmVersionCompatibilityTest {
@@ -15,6 +16,7 @@ class JvmVersionCompatibilityTest {
         jvmSample.cleanAndBuild()
     }
 
+    @Ignore // Fetching the latest supported JDK version does not work in CI
     @Test
     fun testClassTransformationWithLatestJdkVersion() {
         jvmSample.enableJvmIrTransformation = false
@@ -29,6 +31,7 @@ class JvmVersionCompatibilityTest {
         jvmSample.cleanAndBuild()
     }
 
+    @Ignore // Fetching the latest supported JDK version does not work in CI
     @Test
     fun testIrTransformationWithLatestJdkVersion() {
         jvmSample.enableJvmIrTransformation = true
