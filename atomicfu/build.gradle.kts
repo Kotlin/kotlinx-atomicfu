@@ -20,6 +20,7 @@ kotlin {
     linuxX64()
     linuxArm64()
     watchosSimulatorArm64()
+    @Suppress("DEPRECATION", "DEPRECATION_ERROR")
     watchosArm32()
     watchosArm64()
     tvosSimulatorArm64()
@@ -79,6 +80,7 @@ kotlin {
 
     @OptIn(ExperimentalWasmDsl::class)
     wasmWasi {
+        @Suppress("DEPRECATION", "DEPRECATION_ERROR")
         nodejs()
     }
 
