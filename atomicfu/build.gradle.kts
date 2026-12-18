@@ -20,8 +20,6 @@ kotlin {
     linuxX64()
     linuxArm64()
     watchosSimulatorArm64()
-    @Suppress("DEPRECATION", "DEPRECATION_ERROR")
-    watchosArm32()
     watchosArm64()
     tvosSimulatorArm64()
     tvosArm64()
@@ -44,6 +42,8 @@ kotlin {
     // TODO: remove the block completely after updating to Kotlin 2.5.20
     val (major, minor, patch) = project.getKotlinPluginVersion().substringBefore('-').split('.').map(String::toInt)
     if (!KotlinVersion(major, minor, patch).isAtLeast(2, 5, 20)) {
+        @Suppress("DEPRECATION", "DEPRECATION_ERROR")
+        watchosArm32()
         @Suppress("DEPRECATION", "DEPRECATION_ERROR")
         androidNativeArm32()
         @Suppress("DEPRECATION", "DEPRECATION_ERROR")
